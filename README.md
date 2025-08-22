@@ -1,6 +1,6 @@
-# NextProduct Hub
+# SwiftBuy
 
-A simple **NextProduct Hub** e-commerce application with **NextAuth.js authentication** and **MongoDB** integration. Users can view a landing page, browse products, see product details, and add new products after login.
+A simple **SwiftBuy** e-commerce application with **NextAuth.js authentication** and **MongoDB** integration. Users can view a landing page, browse products, see product details, and add new products after login.
 
 ---
 
@@ -18,15 +18,6 @@ A simple **NextProduct Hub** e-commerce application with **NextAuth.js authentic
 
 ## Setup & Installation
 
-1. **Clone the repository**
-## Getting Started
-```bash
-git clone https://github.com/ChibgatullahMinhaz/NextProduct-Hub
-cd project-name
-
-´´´
-
-First, run the development server:
 
 ```bash
 npm run dev
